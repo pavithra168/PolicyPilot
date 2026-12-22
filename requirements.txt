@@ -1,0 +1,22 @@
+# Web API
+fastapi
+uvicorn
+python-dotenv
+
+# Document reading & chunking
+pypdf
+langchain
+langchain-community
+langchain-openai
+
+# Search & Reranking
+rank-bm25
+sentence-transformers
+
+# Guardrails (PII Masking)
+presidio-analyzer
+presidio-anonymizer
+
+# Evaluation (Report Card)
+ragas
+datasets
