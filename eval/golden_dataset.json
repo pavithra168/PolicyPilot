@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What is the leave or sick day policy?",
+    "user_role": "hr_admin",
+    "expected_doc": "HR-Policy.pdf",
+    "ground_truth": "Employees should follow the company leave policy and submit medical certificates when required for sick leave."
+  },
+  {
+    "question": "How is employee absence due to illness controlled?",
+    "user_role": "hr_admin",
+    "expected_doc": "HR-Policy-Manual-Template.pdf",
+    "ground_truth": "The company recognizes staff may be absent due to illness, and absence duration must be monitored under the Controlling Absence Policy."
+  },
+  {
+    "question": "What happens with statutory norms for employee wages?",
+    "user_role": "hr_admin",
+    "expected_doc": "HR-Policy.pdf",
+    "ground_truth": "The company follows statutory norms including employee provident fund and employee state insurance for eligible employees."
+  }
+]
