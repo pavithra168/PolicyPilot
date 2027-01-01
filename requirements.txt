@@ -20,3 +20,4 @@ presidio-anonymizer
 # Evaluation (Report Card)
 ragas
 datasets
+itsdangerous

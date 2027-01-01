@@ -11,13 +11,12 @@ OUTPUT_FILE = DATA_DIR / "chunks.json"
 # Customize these rules for your own sample PDFs!
 def get_allowed_roles(filename: str) -> list[str]:
     name = filename.lower()
-    if "hr" in name or "salary" in name:
+    if "salary" in name:
         return ["hr_admin", "executive"]
     if "legal" in name or "contract" in name:
         return ["legal", "executive"]
     # Default: everyone in the company can read it
     return ["employee", "hr_admin", "legal", "executive"]
-
 
 def ingest_pdfs() -> None:
     pdf_files = list(DATA_DIR.glob("*.pdf"))
