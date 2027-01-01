@@ -885,8 +885,8 @@ Developed collaboratively by a team of two.
 
 | Contributor | GitHub |
 |---|---|
-| Pavithra | [@pavithra168](https://github.com/pavithra168) |
-| Kalyani Jayan | [@kalyani0004](https://github.com/kalyani0004) |
+| Pavithra Praveen| [@pavithra168](https://github.com/pavithra168) |
+| Kalyani J | [@kalyani0004](https://github.com/kalyani0004) |
 
 ---
 
