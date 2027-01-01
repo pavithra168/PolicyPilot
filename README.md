@@ -847,13 +847,6 @@ PolicyPilot can be adapted for:
 
 - Retrieval quality depends on the quality and coverage of indexed documents.
 - Scanned PDFs may require additional OCR processing.
-- Local model performance depends on available hardware.
-- PII detection may produce false positives and false negatives.
-- Prompt injection detection cannot guarantee complete protection.
-- AI-generated responses may contain inaccuracies.
-- Current frontend conversation history is temporary.
-- Google Fonts and Lucide icons require internet access in the current UI.
-- Production deployment requires additional security and performance testing.
 
 ---
 
@@ -861,21 +854,6 @@ PolicyPilot can be adapted for:
 
 - Persistent conversation history.
 - Administrative document management dashboard.
-- Automated policy document indexing.
-- Policy version comparison.
-- Multilingual policy retrieval.
-- Advanced cross-encoder reranking.
-- Automated RAG faithfulness evaluation.
-- Hallucination detection and mitigation.
-- Automated API testing using Pytest.
-- Security regression testing.
-- Audit logging and access monitoring.
-- Database-backed user management.
-- Docker-based deployment.
-- Enterprise Single Sign-On integration.
-- Retrieval analytics dashboard.
-- User feedback and answer rating system.
-- Streaming AI responses.
 
 ---
 
